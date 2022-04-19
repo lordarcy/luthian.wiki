@@ -4,7 +4,7 @@ The Seelie and Unseelie Courts have united into one Fae Court in order to move f
 
 # End period (dark)
 
-The Fae Court has broken back apart into the Seelie and Unseelie Courts. The two courts have gone to war. Every living thing that can flee the area does, and the land is devastated.
+The Fae Court has broken back apart into the Seelie and Unseelie Courts. The two courts have gone to war. Every living thing that can flee the area does, and the land is devastated. Eventually they meet the new Roman incursion and, although they have great initial success, suffer large casualties due to the human's iron weapons. One of the courts buys some of these weapons and inflicts even more harm on their own kind.
 
 # Start period (bright)
 

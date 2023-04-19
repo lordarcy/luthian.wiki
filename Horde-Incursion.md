@@ -2,7 +2,7 @@ Goblinoids / Orc-kind, …
 
 An incursion of epic proportions, known by many names. The Green Blight, The Green Plague, The Green Scourge, The Green Horde, or simply….  The Horde. Brutal green-skinned barbarians with an endless thirst for violence, battle, and mayhem. We don’t know where they came from or why. They have no respect for our holy sites or common decency… they only seem to respect power.
 
-# Horde Timeline:
+# Horde Timeline
 
 * Initial raiding parties
 * Full invasion

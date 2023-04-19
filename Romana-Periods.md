@@ -14,10 +14,10 @@ The Romans expanded their influence over several generations, incorporating thei
 
 Eventually the expansion met with other powerful incursion descendants including the Fae and Avalon and the Emperor (the title of King had been dropped after conquering other "kingdoms") signed onto the Fae Accords.
 
-# Start (bright)
+# Start (dark)
 
 After several generations of peace where the Roman legions were mostly used for local defense, Emperor Constantine and his council decided to expand the empire. They built up the infantry legions, the aerial and land cavalry, and the navy. They had a series of skirmishes with Avalon, the Fae, and dwarves, but concentrated on growing to the south and east.
 
 # End (dark)
 
-A series of incompetent Emperors coincided with growing rebellious elements around the empire. A virulent plague caused local governors and implement emergency control of food and troops. Several provinces took advantage of this isolation to distance themself from the Empire's central bureaucracy. Although there was significant fighting between the various groups the Empire mostly collapsed with a whimper into a collection of independent countries.
+A series of incompetent Emperors coincided with growing rebellious elements around the empire. A virulent plague caused local governors to implement emergency control of food and troops. Several provinces took advantage of this isolation to distance themselves from the Empire's central bureaucracy. Although there was significant fighting between the various groups the Empire mostly collapsed with a whimper into a collection of independent countries.

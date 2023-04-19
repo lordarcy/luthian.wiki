@@ -50,7 +50,7 @@ Signatories include countries, tribes, noble families, merchant guilds, other gu
  
 The Forest is not a signatory to the Accords. They have a separate treaty with the Fae regarding the Incursions Society. In fact, the Fae manage the patrols for the Forest.
  
-The first breach of the Accords took place only five years after they were created. [On the First Breach of the Fae Accords](https://www.worldanvil.com/w/luthian-lordarcy/a/on-the-first-breach-of-the-fae-accords-prose) 
+The first breach of the Accords took place only five years after they were created. [On the First Breach of the Fae Accords](https://github.com/lordarcy/luthian/wiki/On-the-First-Breach-of-the-Fae-Accords) 
  
 # Miscellaneous
 

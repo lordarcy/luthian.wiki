@@ -42,4 +42,4 @@ The journey was as hard as the one before, but both Richard and his mother arriv
 
 Lady Talira's fate remains a mystery.
 
-#fae #fae_accords #history #culture
+#culture #fae #fae_accords #history

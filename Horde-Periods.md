@@ -11,3 +11,5 @@ An incursion of epic proportions, known by many names. The Green Blight, The Gre
 # Start
 
 Through many sacrifices the the Horde shamans have forcefully created a gate into Luthian. Although the connection is currently weak and only allows small groups through, it will grow stronger over time. For now the Horde is concentrating on scouting and conducting raids for slaves and other resources.
+
+#horde #incurion

@@ -1,4 +1,5 @@
-Components:
+# Components
+
 * Hive mind
 * Individual sentience like Ents
 * Leaflings
@@ -13,7 +14,7 @@ Eventually they each found shelter to wait out the storm which continued for day
 
 # Start Period (Light)
 
-They looked up to their elders and asked them where to go only to discover these arboreal inhabitants did not understand their questions. They each, in their own space and time, realized they were no longer in their own lands and the grown trees lacked sentience. With their youthful vigor, they bounded through this new home. 
+They looked up to their elders and asked them where to go only to discover these arboreal inhabitants did not understand their questions. They each, in their own space and time, realized they were no longer in their own lands and the grown trees lacked sentience. With their youthful vigor, they bounded through this new home.
 
 # End Period (Light)
 

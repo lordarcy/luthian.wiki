@@ -13,3 +13,5 @@ Avalon joins the several dozen other kingdoms that have signed the Fae Accords. 
 # End period (Dark)
 
 A new and powerful incursion attacks Avalon. After years of bitter, back-and-forth fighting, the kingdom is conquered, the Round Table is broken, and Camelot falls into ruins.
+
+#avalon #incursion

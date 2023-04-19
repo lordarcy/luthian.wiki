@@ -21,3 +21,5 @@ After several generations of peace where the Roman legions were mostly used for 
 # End (dark)
 
 A series of incompetent Emperors coincided with growing rebellious elements around the empire. A virulent plague caused local governors to implement emergency control of food and troops. Several provinces took advantage of this isolation to distance themselves from the Empire's central bureaucracy. Although there was significant fighting between the various groups the Empire mostly collapsed with a whimper into a collection of independent countries.
+
+#romana #incursion

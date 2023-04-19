@@ -19,3 +19,5 @@ They looked up to their elders and asked them where to go only to discover these
 # End Period (Light)
 
 After an age, they began to find each other with the joy and sorrow those sort of meetings engender. Merging with each other, they began the long process of populating their homes with their children and shepherding the native inhabitants.
+
+#forest #incursion

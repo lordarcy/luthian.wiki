@@ -13,3 +13,5 @@ The survivors of the Fae War sign a peace treaty between the two courts to preve
 # End period (bright)
 
 The peace holds and the land flourishes. The two courts have agreed upon the Fae Accords which govern all who sign them. (Think the Unseelie Accords from The Dresden Files) Several countries/kingdoms/whatever bordering the Fae Kingdoms have signed them, as well as some individuals, nomads, trading houses, and other groups.
+
+#fae #incursion
